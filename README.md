@@ -2,13 +2,13 @@
 
 > **Read-only archive of released versions of silexlabs/flarum-mailing-list.** Not for installation: use [Packagist](https://packagist.org/packages/silexlabs/flarum-mailing-list) or the [upstream repository](https://github.com/silexlabs/flarum-mailing-list).
 
-**0** versions archived · Latest: [`v0.1.0`](https://github.com/flarchive/silexlabs-flarum-mailing-list/tree/archive/v0.1.0) · License: `MIT` · Flarum: `^2.0`
+**1** versions archived · Latest: [`v0.1.0`](https://github.com/flarchive/silexlabs-flarum-mailing-list/tree/archive/v0.1.0) · License: `MIT` · Flarum: `^2.0`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| — | — | — | — |
+| `v0.1.0` | 2026-12-02 | `^2.0` | [Browse](https://github.com/flarchive/silexlabs-flarum-mailing-list/tree/archive/v0.1.0) |
 
 Catalog entry: [packages/silexlabs-flarum-mailing-list.json](https://github.com/flarchive/archive-index/blob/main/packages/silexlabs-flarum-mailing-list.json)
 
